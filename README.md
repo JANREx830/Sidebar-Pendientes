@@ -2,6 +2,11 @@
 
 **SideTask Pro** es una barra lateral flotante y translúcida construida con **Electron** para capturar, organizar y dar seguimiento a pendientes (por ejemplo, de WhatsApp, correo o notas rápidas) en **Windows** y **macOS**.
 
+> **Guías rápidas de instalación:**
+> - [INSTALACION.md](./INSTALACION.md) — Resumen general de instalación y requisitos
+> - [WINDOWS.md](./WINDOWS.md) — Comandos paso a paso para Windows
+> - [MACOS.md](./MACOS.md) — Comandos paso a paso para macOS
+
 ---
 
 ## 1. Requisitos previos
@@ -134,10 +139,7 @@ Cada computadora guarda sus pendientes y configuración de forma independiente e
 | `npm run build:win` | Genera instalador NSIS y versión portable para Windows. |
 | `npm run build:mac` | Genera `.dmg` y `.zip` para macOS (`x64` y `arm64`). |
 
-> **Nota para generar instaladores (`pack`, `dist`, `build:win`, `build:mac`)**: estos comandos requieren `electron-builder`, que actualmente no está en `devDependencies`. Instálalo antes con:
-> ```bash
-> npm install -D electron-builder
-> ```
+> **Nota**: los archivos generados (`Setup .exe`, portable `.exe`, `.dmg`, `.zip`) se guardan en la carpeta `dist/` (ignorada en Git).
 
 ---
 
